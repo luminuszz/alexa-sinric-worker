@@ -10,7 +10,7 @@ const wakeAsync = promisify(wol.wake);
 const APP_KEY = process.env.SINRIC_APP_KEY;
 const APP_SECRET = process.env.SINRIC_APP_SECRET;
 const DEVICE_ID = process.env.SINRIC_DEVICE_ID;
-const TARGET_MAC = process.env.TARGET_MAC || '00:d7:6d:30:4c:ec';
+const TARGET_MAC = process.env.TARGET_MAC
 
 
 
@@ -30,7 +30,7 @@ async function main() {
       console.log(`Device turned ${state ? 'ON' : 'OFF'}`);
 
       try {
-        if (state) {
+        if (state && TARGET_MAC) {
           await  wakeAsync(TARGET_MAC)
         }
         return true
