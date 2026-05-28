@@ -1,0 +1,22 @@
+{
+  "name": "fauxmojs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "dependencies": {
+    "sinricpro": "^5.1.0",
+    "ts-node": "^10.9.2",
+    "wake_on_lan": "^1.0.0"
+  },
+  "scripts": {
+    "start": "ts-node index.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.20.0",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/wake_on_lan": "^0.0.33",
+    "typescript": "^6.0.3"
+  }
+}

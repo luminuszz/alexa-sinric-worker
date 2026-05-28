@@ -1,0 +1,8 @@
+services:
+  alexa_sinric_wol:
+    build: .
+    container_name: alexa-sinric-worker
+    network_mode: host
+    env_file:
+      - .env
+    restart: always
